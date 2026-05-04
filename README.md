@@ -1,128 +1,66 @@
-# AI Security Incident Dashboard
+🚀 AI Security Incident Processing System
 
-An AI-assisted, data-heavy security operations interface that simulates how analysts investigate incidents and interact with automated intelligence systems in real time.
+Backend-oriented AI system for analyzing, structuring, and streaming insights from security incident data using LLM-driven workflows.
 
-Built to explore how modern AI-native tools can improve clarity, speed, and trust in high-signal environments like cybersecurity operations.
+💡 Overview
 
----
+This project demonstrates how AI can be integrated into backend systems to process unstructured incident data and generate structured, actionable outputs in real time.
 
-## 🚀 Overview
+The system is designed around:
 
-The dashboard models a simplified Security Operations Center (SOC) experience:
+Asynchronous processing workflows
+Streaming AI outputs
+Structured reasoning artifacts
+Backend-ready architecture
 
-- Browse and filter security incidents  
-- Inspect detailed event data and timelines  
-- Trigger AI-driven analysis  
-- Observe real-time streaming insights and system status  
+🎯 Core Objectives
+Build an AI-powered processing pipeline for unstructured security data
+Simulate real-time backend execution using streaming updates
+Generate structured outputs suitable for downstream systems
+Design for scalability, observability, and system reliability
 
-Rather than integrating real backend services, the application simulates system behavior to focus on frontend architecture, interaction design, and product feel.
+⚙️ System Capabilities
+🧠 AI Processing Pipeline
+Trigger-based analysis workflow
+Converts raw incident data into structured outputs
+Designed for integration with LLM APIs and RAG pipelines
+🔁 Streaming Execution Model
+Simulates async backend jobs with incremental output
+Step-by-step analysis progression
+Reduces latency perception and improves observability
+📊 Structured Output Generation
+Produces JSON-style reasoning outputs
+Enables reuse across systems and workflows
+Supports future persistence and analytics
+⚡ System Observability
+Explicit state transitions (pending → running → complete → error)
+Streaming logs for visibility into processing steps
+Retry and failure handling mechanisms
 
----
+🏗️ Architecture
+Frontend: React + TypeScript
+Processing Layer (Simulated): Async + streaming workflows
+AI Layer: LLM-ready architecture (prompt pipelines + structured outputs)
+Planned Backend Integration:
+Node.js / Python processing services
+WebSocket-based streaming
+Persistent storage (PostgreSQL / Redis / S3)
+Scalable job queues (event-driven processing)
 
-## ❗ Why This Project
+🔧 Engineering Concepts Demonstrated
+Backend-oriented AI system design
+Streaming and async processing patterns
+Structured output generation for AI systems
+Separation of processing and presentation layers
+Design for scalability and system observability
 
-Security analysts operate in high-pressure environments where unclear interfaces, delayed feedback, or poor visibility can lead to missed threats.
+🔮 Future Work
+Replace simulated processing with real backend services
+Integrate LLM APIs for live structured analysis
+Implement distributed job queue for incident processing
+Add persistent storage and caching layer
+Expand into multi-tenant, production-ready system
 
-This project explores how:
+📌 Summary
 
-- Real-time feedback improves trust in automated systems  
-- Clear UI hierarchy reduces cognitive load  
-- AI-assisted workflows can accelerate investigation without sacrificing transparency  
-
-The goal is not just functionality, but creating an interface that feels reliable under pressure.
-
----
-
-## 🎯 Key Goals
-
-- Design and implement **data-heavy UI workflows** (lists, filtering, selection, detail views)  
-- Simulate **real-time system feedback** using streaming logs and progressive updates  
-- Build **AI-assisted interaction patterns** (trigger → analyze → stream → result)  
-- Emphasize **UX clarity and trust** through explicit loading, empty, and error states  
-- Structure components for **scalability and maintainability**
-
----
-
-## 🧩 Features
-
-### Incident Management
-- Searchable and filterable incident list  
-- Severity-based visual hierarchy  
-- Fast selection and contextual navigation  
-
-### Incident Detail View
-- Structured metadata and event breakdown  
-- Timeline-style log display  
-- Clear call-to-action for AI analysis  
-
-### AI Analysis Panel
-- Simulated streaming output (step-by-step analysis)  
-- Status progression (pending → running → complete)  
-- Retry handling and failure states  
-
-### UX & Product Considerations
-- Loading skeletons and empty states  
-- Error handling with recovery paths  
-- Micro-interactions and responsive feedback  
-- Clean layout optimized for cognitive clarity  
-
----
-
-## 🏗️ Architecture Notes
-
-- Component-driven structure separating concerns between list, detail, and AI interaction panels  
-- Mocked data layer to simulate asynchronous workflows and streaming updates  
-- State managed locally to keep UI interactions predictable and easy to extend  
-- Designed with future integration points for APIs, WebSockets, and LLM backends  
-
----
-
-## 🛠️ Tech Stack
-
-- React + TypeScript  
-- Tailwind CSS  
-- Mock data + simulated streaming (setInterval)  
-- Component-based architecture  
-
----
-
-## 🧠 Design Philosophy
-
-This project prioritizes **clarity, feedback, and trust** in complex workflows:
-
-- **Visibility of system state**  
-  Users should always understand what the system is doing (loading, processing, error, complete).
-
-- **Progressive disclosure**  
-  Information is layered to avoid overwhelming users while still enabling deep inspection when needed.
-
-- **Immediate feedback loops**  
-  Actions (e.g., triggering analysis) produce visible, incremental results rather than delayed responses.
-
-- **Resilience and recovery**  
-  Error states are explicit and actionable, allowing users to retry or adjust workflows without confusion.
-
-- **Performance perception**  
-  Micro-interactions and streaming updates reduce perceived latency and improve responsiveness.
-
----
-
-## 🔮 Future Improvements
-
-- Real backend integration (API + WebSockets)  
-- Persistent state and caching (TanStack Query)  
-- Role-based views for different analyst personas  
-- Advanced filtering and anomaly detection visualization  
-- Integration with real LLM endpoints for live analysis  
-
----
-
-## 📸 Preview
-
-Images are captured in the `screenshots` folder, including the full dashboard, AI streaming state, final recommendation, and upload-visible view.
-
----
-
-## 📌 Notes
-
-This project is intentionally scoped to demonstrate frontend architecture, UX thinking, and AI interaction patterns in a realistic but controlled environment.
+This project demonstrates how AI can be embedded into backend systems to create scalable, observable, and reusable processing pipelines, rather than one-off LLM applications.
