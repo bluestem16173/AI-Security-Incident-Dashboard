@@ -62,13 +62,13 @@ export default function AIPanel({
   return (
     <div className="h-full flex flex-col p-4">
       <div className="flex justify-between items-center mb-3">
-        <h3 className="text-lg font-semibold text-white">AI Analysis</h3>
+        <h3 className="text-lg font-semibold tracking-tight text-white">AI Analysis</h3>
         <span className="text-xs bg-gray-700 text-white px-2 py-1 rounded">
           {running ? "Running" : "Idle"}
         </span>
       </div>
 
-      <div className="flex-1 overflow-auto text-sm space-y-2 font-mono">
+      <div className="flex-1 overflow-auto space-y-2">
         {logs.length === 0 ? (
           <div className="text-gray-500 text-sm">
             Waiting for trigger...
@@ -77,14 +77,14 @@ export default function AIPanel({
           logs.map((log, i) => (
             <div
               key={i}
-              className={`px-3 py-2 rounded-lg ${
+              className={`px-3 py-2 rounded-lg font-mono text-sm ${
                 i === logs.length - 1 ? "animate-pulse" : ""
               } ${
                 log.includes("Recommended")
-                  ? "bg-green-900 text-green-300 border border-green-500"
+                  ? "bg-green-900 text-green-300 border border-green-500 shadow-green-500/20 shadow"
                   : log.includes("Confidence")
                     ? "bg-blue-900 text-blue-300"
-                    : "bg-gray-800 text-green-400"
+                    : "bg-gray-800 text-green-400 shadow-inner"
               }`}
             >
               {log}
@@ -94,8 +94,8 @@ export default function AIPanel({
       </div>
 
       {!running && logs.length > 0 && (
-        <div className="mt-4 p-3 bg-blue-900/40 border border-blue-500 rounded-lg">
-          <div className="text-xs text-blue-300 uppercase mb-1">
+        <div className="mt-4 p-3 bg-blue-900/40 border border-blue-500 rounded-lg shadow-lg shadow-green-500/20">
+          <div className="text-xs uppercase text-gray-400 tracking-wide mb-1">
             Final Recommendation
           </div>
           <div className="text-sm text-white">
@@ -104,7 +104,7 @@ export default function AIPanel({
           <button
             type="button"
             onClick={onRunAgain}
-            className="mt-2 px-3 py-1 bg-blue-600 text-white rounded text-sm hover:bg-blue-700"
+            className="mt-4 px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition shadow-sm hover:shadow-md"
           >
             Re-run Analysis
           </button>

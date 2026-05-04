@@ -38,9 +38,9 @@ export default function App() {
   };
 
   return (
-    <div className="h-screen flex flex-col bg-gray-100 text-gray-900">
+    <div className="h-screen flex flex-col bg-gray-200 text-gray-900">
       <div className="px-4 py-3 border-b bg-white flex justify-between items-center shadow-sm">
-        <h1 className="text-lg font-semibold">AI Security Dashboard</h1>
+        <h1 className="text-lg font-semibold tracking-tight">AI Security Dashboard</h1>
         <div className="flex items-center gap-4">
           <span className="text-sm text-gray-500">Live Monitoring</span>
           <div className="flex gap-2">
@@ -61,7 +61,7 @@ export default function App() {
         </div>
       </div>
       <div className="grid grid-cols-12 h-full gap-3 p-3">
-        <div className="col-span-3 bg-white rounded-xl shadow-sm flex flex-col overflow-hidden">
+        <div className="col-span-3 bg-white rounded-2xl shadow-md border border-gray-100">
           <IncidentList
             incidents={incidents}
             selected={selected}
@@ -69,7 +69,7 @@ export default function App() {
           />
         </div>
 
-        <div className="col-span-5 bg-white rounded-xl shadow-sm p-6">
+        <div className="col-span-5 bg-white rounded-2xl shadow-md border border-gray-100 p-6">
           <IncidentDetail
             incident={selected}
             onRunAI={handleRunAI}
@@ -77,7 +77,7 @@ export default function App() {
           />
         </div>
 
-        <div className="col-span-4 bg-gray-950 rounded-xl shadow-sm p-4 flex flex-col">
+        <div className="col-span-4 bg-gray-950 rounded-2xl shadow-lg p-4 flex flex-col">
           <AIPanel 
             trigger={runAI} 
             incident={selected}

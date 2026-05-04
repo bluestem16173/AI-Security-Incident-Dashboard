@@ -23,27 +23,27 @@ export default function IncidentDetail({
 
   return (
     <div className="p-6 h-full flex flex-col">
-      <h2 className="text-2xl font-bold mb-4 text-gray-900">{incident.id} Detail</h2>
+      <h2 className="text-xl font-semibold tracking-tight mb-4">{incident.id} Detail</h2>
       
       <div className="flex flex-col gap-4 flex-1">
-        <div className="bg-white p-4 rounded-lg border border-gray-100 shadow-sm">
-          <h3 className="text-sm font-semibold text-gray-500 uppercase tracking-wider mb-1">Source</h3>
-          <p className="font-medium text-gray-900">{incident.source}</p>
+        <div className="bg-gray-50 border border-gray-200 rounded-xl p-4 shadow-sm">
+          <h3 className="text-xs uppercase text-gray-400 tracking-wide mb-1">Source</h3>
+          <p className="text-sm text-gray-800 font-medium">{incident.source}</p>
         </div>
         
-        <div className="bg-white p-4 rounded-lg border border-gray-100 shadow-sm">
-          <h3 className="text-sm font-semibold text-gray-500 uppercase tracking-wider mb-1">Timestamp</h3>
-          <p className="font-medium text-gray-900">{new Date(incident.timestamp).toLocaleString()}</p>
+        <div className="bg-gray-50 border border-gray-200 rounded-xl p-4 shadow-sm">
+          <h3 className="text-xs uppercase text-gray-400 tracking-wide mb-1">Timestamp</h3>
+          <p className="text-sm text-gray-800 font-medium">{new Date(incident.timestamp).toLocaleString()}</p>
         </div>
 
-        <div className="bg-white p-4 rounded-lg border border-gray-100 shadow-sm">
-          <h3 className="text-sm font-semibold text-gray-500 uppercase tracking-wider mb-1">Message</h3>
-          <p className="text-gray-800 bg-gray-50 p-3 rounded-lg border border-gray-100 mt-2 font-mono text-sm shadow-inner">{incident.message}</p>
+        <div className="bg-gray-50 border border-gray-200 rounded-xl p-4 shadow-sm">
+          <h3 className="text-xs uppercase text-gray-400 tracking-wide mb-1">Message</h3>
+          <p className="text-sm text-gray-800 font-medium">{incident.message}</p>
         </div>
         
-        <div className="bg-white p-4 rounded-lg border border-gray-100 shadow-sm flex items-center justify-between">
-          <h3 className="text-sm font-semibold text-gray-500 uppercase tracking-wider">Status</h3>
-          <span className="inline-block px-3 py-1 rounded-full text-sm font-medium bg-blue-100 text-blue-800">
+        <div className="bg-gray-50 border border-gray-200 rounded-xl p-4 shadow-sm flex items-center justify-between">
+          <h3 className="text-xs uppercase text-gray-400 tracking-wide">Status</h3>
+          <span className="text-xs bg-blue-100 text-blue-700 px-2 py-1 rounded-full font-medium">
             {incident.status}
           </span>
         </div>
@@ -54,10 +54,10 @@ export default function IncidentDetail({
           onClick={onRunAI}
           disabled={running}
           className={clsx(
-            "mt-4 w-full px-4 py-2 rounded-lg transition shadow-sm",
+            "mt-4 px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition shadow-sm hover:shadow-md w-full",
             running
-              ? "bg-gray-400 cursor-not-allowed"
-              : "bg-blue-600 text-white hover:bg-blue-700 hover:shadow-md"
+              ? "opacity-70 cursor-not-allowed"
+              : ""
           )}
         >
           {running ? "Analyzing..." : "Analyze with AI"}
