@@ -119,9 +119,7 @@ This project prioritizes **clarity, feedback, and trust** in complex workflows:
 
 ## 📸 Preview
 
-![Dashboard Overview](./screenshots/dashboard.png)  
-![Incident Detail](./screenshots/detail.png)  
-![AI Streaming Panel](./screenshots/ai-stream.png)  
+Images are captured in the `screenshots` folder, including the full dashboard, AI streaming state, final recommendation, and upload-visible view.
 
 ---
 
